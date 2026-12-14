@@ -1,0 +1,43 @@
+baseURL = "https://sachaloskov.github.io/labveilletech/"
+defaultContentLanguage = "fr"
+locale = "fr-ch"
+title = "Lab Veille Tech · Sacha Loskov"
+theme = "PaperMod"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowToc = true
+  ShowBreadCrumbs = true
+  [params.homeInfoParams]
+    Title = "Conception de solutions numériques basées sur l'IA"
+    Content = "Ma veille sur l'UX, l'IA et la création d'applications."
+
+[menu]
+  [[menu.main]]
+    name = "Articles"
+    pageRef = "/posts"
+    weight = 1
+  [[menu.main]]
+    name = "Catégories"
+    pageRef = "/categories"
+    weight = 2
+  [[menu.main]]
+    name = "Tags"
+    pageRef = "/tags"
+    weight = 3
+  [[menu.main]]
+    name = "Recherche"
+    pageRef = "/search"
+    weight = 4
+  [[menu.main]]
+    name = "À propos"
+    pageRef = "/a-propos"
+    weight = 5
